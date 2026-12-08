@@ -39,7 +39,26 @@ echo "sdk.dir=$ANDROID_HOME" > local.properties
 Release builds are signed with the repository's debug key so that they can be installed for testing. Replace the
 `signingConfigs` block with your own keystore before distributing builds.
 
-The `versionCode` is `1190` so that builds can update older Termux:Monet installations.
+The `versionCode` is derived from the semantic version (`major * 100000 + minor * 1000 + patch`, so `0.119.0` is
+`119000`), which keeps it above the old fork's `1020`.
+
+## Releases
+
+Releases are built and published by GitHub Actions (`.github/workflows/release.yml`). Every push to `main` that
+contains a change worth shipping creates a GitHub release:
+
+- the version follows [Conventional Commits](https://www.conventionalcommits.org/) since the last tag: `fix:` and
+  `perf:` bump the patch, `feat:` bumps the minor, `type!:` or `BREAKING CHANGE` bumps the major;
+- `docs:`, `ci:`, `chore:`, `test:`, `style:` and `build:` commits do not trigger a release on their own;
+- `[skip release]` in the head commit message suppresses the release;
+- `workflow_dispatch` can force a patch/minor/major bump or build without publishing.
+
+Each release ships per-ABI APKs, a universal APK and `sha256sums.txt`, after the unit tests pass.
+
+Release signing uses the `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and
+`ANDROID_KEY_PASSWORD` repository secrets. Without them the APKs are signed with the public test key and the
+release notes say so; configure the secrets before distributing builds, because switching keys later requires
+users to reinstall.
 
 ## Differences from upstream
 
