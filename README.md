@@ -52,7 +52,7 @@ contains a change worth shipping creates a GitHub release:
 - `docs:`, `ci:`, `chore:`, `test:`, `style:` and `build:` commits do not trigger a release on their own, and commits
   scoped to CI or documentation (for example `fix(ci):`) are ignored as well;
 - `[skip release]` in the head commit message suppresses the release;
-- `workflow_dispatch` can force a patch/minor/major bump or build without publishing.
+- `workflow_dispatch` can force a patch/minor/major release, even without new commits, or build without publishing.
 
 Each release ships per-ABI APKs, a universal APK and `sha256sums.txt`, after the unit tests pass.
 

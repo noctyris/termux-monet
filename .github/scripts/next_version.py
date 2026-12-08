@@ -119,8 +119,15 @@ def main():
         should_release = False
         reason = "HEAD requests [skip release]"
     elif not commits:
-        should_release = False
-        reason = "no commits since " + (previous or "the beginning of the history")
+        if forced in ("major", "minor", "patch"):
+            # A manual dispatch can rebuild and publish a release even when no
+            # commit landed since the last tag.
+            should_release = True
+            bump = forced
+            reason = "manual %s release without new commits" % forced
+        else:
+            should_release = False
+            reason = "no commits since " + (previous or "the beginning of the history")
     else:
         for commit in commits:
             kind, scope, breaking = classify(commit)
