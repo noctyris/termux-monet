@@ -8,6 +8,9 @@ The version follows the Conventional Commits already used in the repository:
     <type>!: ...       -> major bump (also "BREAKING CHANGE" in the body)
     docs/ci/chore/...  -> no release on their own
 
+Commits scoped to CI or documentation ("fix(ci): ...") never bump the
+version either; only changes to the app, its libraries or the build count.
+
 The versionCode is derived from the semantic version
 (major * 100000 + minor * 1000 + patch), so 0.119.0 -> 119000 and it keeps
 increasing for every patch, minor and major release.
@@ -28,6 +31,7 @@ CONVENTIONAL = re.compile(
     r"^(?P<type>[A-Za-z]+)(?:\((?P<scope>[^)]*)\))?(?P<breaking>!)?:\s*(?P<description>.+)"
 )
 PATCH_TYPES = {"fix", "perf", "refactor", "revert"}
+SKIP_SCOPES = {"ci", "docs", "doc", "build", "workflow", "release", "deps", "chore"}
 FIELD = "\x1f"
 RECORD = "\x1e"
 
@@ -86,7 +90,9 @@ def classify(commit):
         or "BREAKING CHANGE" in commit["body"]
         or "BREAKING-CHANGE" in commit["body"]
     )
-    return (match.group("type").lower() if match else None), breaking
+    kind = match.group("type").lower() if match else None
+    scope = (match.group("scope") or "").strip().lower() if match else ""
+    return kind, scope, breaking
 
 
 def parse_version(tag):
@@ -117,7 +123,10 @@ def main():
         reason = "no commits since " + (previous or "the beginning of the history")
     else:
         for commit in commits:
-            kind, breaking = classify(commit)
+            kind, scope, breaking = classify(commit)
+            if scope in SKIP_SCOPES:
+                # A CI or documentation fix is not an app change.
+                continue
             if breaking:
                 bump = "major"
             elif kind == "feat" and bump != "major":

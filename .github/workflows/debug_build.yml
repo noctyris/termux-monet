@@ -2,9 +2,7 @@ name: Build nightly
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
+  # main is covered by the Release workflow; keep debug APKs for review builds.
   pull_request:
     branches:
       - main

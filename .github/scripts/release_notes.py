@@ -95,6 +95,9 @@ def main():
             description = subject
         if description.lower().startswith("merge "):
             continue
+        if description.lower() in ("initial commit",) or description.lower().startswith("update readme"):
+            # Repository housekeeping, not an app change.
+            continue
         group = GROUPS.get(kind, "Other")
         line = "- %s ([%s](https://github.com/%s/commit/%s))" % (
             description,

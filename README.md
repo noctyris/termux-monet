@@ -49,7 +49,8 @@ contains a change worth shipping creates a GitHub release:
 
 - the version follows [Conventional Commits](https://www.conventionalcommits.org/) since the last tag: `fix:` and
   `perf:` bump the patch, `feat:` bumps the minor, `type!:` or `BREAKING CHANGE` bumps the major;
-- `docs:`, `ci:`, `chore:`, `test:`, `style:` and `build:` commits do not trigger a release on their own;
+- `docs:`, `ci:`, `chore:`, `test:`, `style:` and `build:` commits do not trigger a release on their own, and commits
+  scoped to CI or documentation (for example `fix(ci):`) are ignored as well;
 - `[skip release]` in the head commit message suppresses the release;
 - `workflow_dispatch` can force a patch/minor/major bump or build without publishing.
 

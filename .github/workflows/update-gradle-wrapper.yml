@@ -1,16 +1,16 @@
 name: Update Gradle Wrapper
 
+# Manual only: AGP 8.13.2 is not compatible with every newer Gradle release
+# (Gradle 9.6 removed InternalProblems), so wrapper bumps must be deliberate.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * 0"
 
 jobs:
   update-gradle-wrapper:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Update Gradle Wrapper
         uses: gradle-update/update-gradle-wrapper-action@v1
