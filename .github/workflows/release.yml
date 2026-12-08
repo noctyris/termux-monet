@@ -115,6 +115,7 @@ jobs:
       - name: Collect APKs and checksums
         run: |
           version="${{ needs.prepare.outputs.version }}"
+          tag="${{ needs.prepare.outputs.tag }}"
           shopt -s nullglob
           apks=(app/build/outputs/apk/release/*.apk)
           if [ ${#apks[@]} -eq 0 ]; then
@@ -122,7 +123,9 @@ jobs:
             exit 1
           fi
           for apk in "${apks[@]}"; do
-            abi="${apk##*_}"
+            # Strip "termux-app_<tag>_" rather than the last underscore so that
+            # ABIs containing one (x86_64) keep their full name.
+            abi="${apk##*${tag}_}"
             cp "$apk" "dist/TermuxMonet-v${version}-${abi}"
           done
           (cd dist && sha256sum TermuxMonet-*.apk > sha256sums.txt)
