@@ -12,7 +12,7 @@
 ]>
 <resources>
     <string name="permission_run_command_label">Выполнять команды в &TERMUX_APP_NAME; среда</string>
-    <string name="permission_run_command_description">выполнять произвольные команды в среде &amp;TERMUX_APP_НАЗВАНИЕ; и получать доступ к файлам</string>
+    <string name="permission_run_command_description">выполнять произвольные команды в среде &TERMUX_APP_NAME; и получать доступ к файлам</string>
     <string name="bootstrap_installer_body">Установка загрузочных пакетов…</string>
     <string name="bootstrap_error_title">Невозможно установить бутстрап</string>
     <string name="shared_user_label">&TERMUX_APP_NAME; пользователь</string>
@@ -139,7 +139,7 @@
     <string name="termux_extrakeys_blur_enabled_on">ExtraKeys Размытый фон будет включен.</string>
     <string name="termux_sessions_blur_enabled_title">Сессии Размытый фон</string>
     <string name="termux_sessions_blur_enabled_off">Размытый фон сеансов будет отключен. Добавляет прозрачный и размытый фон в меню сеансов. (Может повлиять на производительность) (По умолчанию)</string>
-    <string name="termux_gui_preferences_title">&amp;TERMUX_GUI_ПРИЛОЖЕНИЕ_НАЗВАНИЕ;</string>
+    <string name="termux_gui_preferences_title">&TERMUX_GUI_APP_NAME;</string>
     <string name="termux_gui_preferences_summary">Предпочтения для &TERMUX_GUI_APP_NAME; приложение</string>
     <string name="termux_sessions_header">Меню сеансов</string>
     <string name="termux_sessions_blur_enabled_on">Сессии Размытый фон будут включены.</string>

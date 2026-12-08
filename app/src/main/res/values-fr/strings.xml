@@ -19,7 +19,7 @@
     <string name="action_file_received_open_directory">Ouvrir le répertoire</string>
     <string name="error_background_image_loading_from_gallery_failed">Échec du chargement de l\'image. Essayez une autre image.</string>
     <string name="error_termux_service_start_failed_bg">Échec du démarrage de TermuxService lorsque l\'application est en arrière-plan en raison de restrictions d\'arrière-plan Android.</string>
-    <string name="title_activity_termux_settings">&amp;TERMUX_APP_NAME ; Paramètres</string>
+    <string name="title_activity_termux_settings">&TERMUX_APP_NAME; Paramètres</string>
     <string name="termux_preferences_summary">Préférences pour &TERMUX_APP_NAME; application</string>
     <string name="termux_debugging_preferences_title">Débogage</string>
     <string name="termux_terminal_view_key_logging_enabled_off">Les journaux n\'auront pas d\'entrées pour les clés d\'affichage du terminal. (Défaut)</string>
@@ -28,11 +28,11 @@
     <string name="bootstrap_installer_body">Installation des packages bootstrap…</string>
     <string name="bootstrap_error_try_again">Essayer à nouveau</string>
     <string name="action_new_session">Nouvelle session</string>
-    <string name="bootstrap_error_not_primary_user_message">&amp;TERMUX_APP_NAME ; ne peut être exécuté qu\'en tant qu\'utilisateur principal.
-\nFichiers binaires Bootstrap compilés pour &amp;TERMUX_APP_NAME; ont un chemin $PREFIX codé en dur et ne peuvent pas être installés sous un autre chemin que :
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME; ne peut être exécuté qu\'en tant qu\'utilisateur principal.
+\nFichiers binaires Bootstrap compilés pour &TERMUX_APP_NAME; ont un chemin $PREFIX codé en dur et ne peuvent pas être installés sous un autre chemin que :
 \n%1$s.</string>
-    <string name="bootstrap_error_installed_on_portable_sd">&amp;TERMUX_APP_NAME ; ne peut pas être installé sur une carte SD portable/externe/amovible sur votre appareil.
-\nFichiers binaires Bootstrap compilés pour &amp;TERMUX_APP_NAME; ont un chemin $PREFIX codé en dur et ne peuvent pas être installés sous un autre chemin que :
+    <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME; ne peut pas être installé sur une carte SD portable/externe/amovible sur votre appareil.
+\nFichiers binaires Bootstrap compilés pour &TERMUX_APP_NAME; ont un chemin $PREFIX codé en dur et ne peuvent pas être installés sous un autre chemin que :
 \n%1$s.</string>
     <string name="title_max_terminals_reached">Nombre maximal de terminaux atteints</string>
     <string name="msg_max_terminals_reached">Fermez ceux qui existent déjà avant d\'en créer de nouveaux.</string>

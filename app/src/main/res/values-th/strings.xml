@@ -55,7 +55,7 @@
     <string name="msg_generating_report">กำลังสร้างรายงาน</string>
     <string name="title_share_selected_text_with">ลงข้อความที่เลือกไปยัง:</string>
     <string name="title_select_url_none_found">ไม่พบ URL ในเทอร์มินอล</string>
-    <string name="error_styling_not_installed">&amp;TERMUX_STYLING_APPME; ปลั๊กอินไม่ติดตั้ง</string>
+    <string name="error_styling_not_installed">&TERMUX_STYLING_APP_NAME; ปลั๊กอินไม่ติดตั้ง</string>
     <string name="termux_plugin_error_notifications_enabled_on">แสดงแฟลชและการแจ้งเตือนข้อผิดพลาดของปลั๊กอิน (ค่าเริ่มต้น)</string>
     <string name="termux_terminal_io_preferences_summary">การตั้งค่าสําหรับเทอร์มินัล I / O</string>
     <string name="termux_terminal_io_preferences_title">เทอมินอล I/O</string>
@@ -73,6 +73,6 @@
     <string name="termux_plugin_error_notifications_enabled_off">ปิดแฟลชและการแจ้งเตือนสำหรับข้อผิดพลาดของปลั๊กอิน</string>
     <string name="termux_keyboard_header">คีย์บอร์ด</string>
     <string name="termux_terminal_view_view_header">ดู</string>
-    <string name="termux_style_preferences_summary">การตั้งค่าสําหรับ &amp; MUX_APPME_ME; รูปลักษณ์และการปรับแต่ง</string>
+    <string name="termux_style_preferences_summary">การตั้งค่าสําหรับ &TERMUX_APP_NAME; รูปลักษณ์และการปรับแต่ง</string>
     <string name="termux_background_image_enabled_title">แสดงภาพพื้นหลัง</string>
 </resources>

@@ -12,7 +12,7 @@
 ]>
 <resources>
     <string name="shared_user_label">مستخدم Termux</string>
-    <string name="permission_run_command_label">تشغيل الأوامر في &amp;TERMUX_APP_NAME؛ بيئة</string>
+    <string name="permission_run_command_label">تشغيل الأوامر في &TERMUX_APP_NAME; بيئة</string>
     <string name="bootstrap_error_abort">إلغاء</string>
     <string name="action_new_session">فصل جديد</string>
     <string name="title_max_terminals_reached">تم الوصول للحد الأقصى من الترمنل</string>
@@ -103,7 +103,7 @@
     <string name="termux_background_header">خلفية</string>
     <string name="termux_background_image_enabled_title">عرض صورة الخلفية</string>
     <string name="termux_background_image_enabled_on">سيتم تمكين صورة الخلفية.</string>
-    <string name="termux_api_preferences_summary">تفضيلات &amp;TERMUX_API_APP_NAME؛ برنامج</string>
+    <string name="termux_api_preferences_summary">تفضيلات &TERMUX_API_APP_NAME; برنامج</string>
     <string name="termux_monet_background_enabled_title">خلفية مونيه (غير مستقرة)</string>
     <string name="termux_monet_background_enabled_on">سيتم تمكين خلفية مونيه.</string>
     <string name="termux_extrakeys_blur_enabled_off">سيتم تعطيل الخلفية غير الواضحة للمفاتيح الإضافية. يضيف خلفية شفافة وغير واضحة إلى المفاتيح الإضافية. (قد يؤثر على الأداء) (افتراضي)</string>
@@ -111,7 +111,7 @@
     <string name="termux_sessions_blur_enabled_title">جلسات خلفية غير واضحة</string>
     <string name="termux_sessions_blur_enabled_off">سيتم تعطيل الخلفية غير الواضحة للجلسات. يضيف خلفية شفافة وغير واضحة إلى قائمة الجلسات. (قد يؤثر على الأداء) (افتراضي)</string>
     <string name="termux_sessions_blur_enabled_on">سيتم تمكين الخلفية غير الواضحة للجلسات.</string>
-    <string name="termux_gui_preferences_summary">تفضيلات &amp;TERMUX_GUI_APP_NAME؛ برنامج</string>
+    <string name="termux_gui_preferences_summary">تفضيلات &TERMUX_GUI_APP_NAME; برنامج</string>
     <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME; لا يمكن تثبيته على بطاقة SD المحمولة/الخارجية/القابلة للإزالة على جهازك. تم تجميع الملفات التنفيذية للتهيئة الخاصة بـ &TERMUX_APP_NAME; بمسار $PREFIX مدمج ولا يمكن تثبيتها تحت أي مسار آخر غير: %1$s.</string>
     <string name="error_termux_service_execution_command_shell_name_unset">اسم الطرفية غير مضبوط ولكن وضع إنشاء الطرفية `%1$s` تم تمريره</string>
     <string name="error_run_command_service_invalid_intent_action">إجراء النواية غير صالح لخدمة RunCommand: `%1$s`</string>

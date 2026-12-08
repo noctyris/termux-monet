@@ -47,26 +47,26 @@
     <string name="termux_soft_keyboard_enabled_off">Klavye devre dışı bırakılacaktır.</string>
     <string name="termux_soft_keyboard_enabled_only_if_no_hardware_on">Sanal klavye, yalnızca herhangi bir donanım klavyesi bağlı değilse etkinleştirilecektir.</string>
     <string name="termux_terminal_view_view_header">Görünüm</string>
-    <string name="termux_style_preferences_summary">&amp;TERMUX_APP_NAME için tercihler; görünüm ve özelleştirme</string>
+    <string name="termux_style_preferences_summary">&TERMUX_APP_NAME; görünümü ve özelleştirmesi için tercihler</string>
     <string name="termux_background_header">Arkaplan</string>
     <string name="termux_background_image_enabled_on">Arkaplan resmi etkinleştirilecektir.</string>
-    <string name="termux_api_preferences_summary">&amp;TERMUX_API_APP_NAME için tercihler; uygulama</string>
-    <string name="permission_run_command_description">&amp;TERMUX_APP_NAME içinde isteğe bağlı komutlar yürütün; ortam ve erişim dosyaları</string>
+    <string name="termux_api_preferences_summary">&TERMUX_API_APP_NAME; uygulaması için tercihler</string>
+    <string name="permission_run_command_description">&TERMUX_APP_NAME; ortamında isteğe bağlı komutlar yürütün ve dosyalara erişin</string>
     <string name="bootstrap_error_title">Önyükleme paketleri yüklenemiyor</string>
-    <string name="permission_run_command_label">&amp;TERMUX_APP_NAME içinde komutları çalıştırın; çevre</string>
+    <string name="permission_run_command_label">&TERMUX_APP_NAME; ortamında komutları çalıştırın</string>
     <string name="bootstrap_installer_body">Önyükleme paketleri yükleniyor…</string>
     <string name="bootstrap_error_body">&TERMUX_APP_NAME; Önyükleme paketlerini yükleyemedi.</string>
     <string name="bootstrap_error_try_again">Tekrar deneyin</string>
     <string name="action_new_session_failsafe">Güvenli</string>
     <string name="action_new_session">Yeni oturum</string>
-    <string name="bootstrap_error_installed_on_portable_sd">&amp;TERMUX_APP_NAME; cihazınızdaki taşınabilir/harici/çıkarılabilir sd kartına yüklenemez.
-\n&amp;TERMUX_APP_NAME için derlenen önyükleme ikili dosyaları; sabit kodlu $PREFIX yoluna sahiptir ve aşağıdakilerden başka herhangi bir yol altına kurulamaz:
+    <string name="bootstrap_error_installed_on_portable_sd">&TERMUX_APP_NAME; cihazınızdaki taşınabilir/harici/çıkarılabilir sd kartına yüklenemez.
+\n&TERMUX_APP_NAME; için derlenen önyükleme ikili dosyaları sabit kodlu $PREFIX yoluna sahiptir ve aşağıdakilerden başka herhangi bir yol altına kurulamaz:
 \n%1$s.</string>
     <string name="msg_max_terminals_reached">Yenisini oluşturmadan önce mevcut olanları kapatın.</string>
     <string name="action_rename_session_confirm">Ayarla</string>
     <string name="action_toggle_soft_keyboard">Klavye</string>
-    <string name="bootstrap_error_not_primary_user_message">&amp;TERMUX_APP_NAME; yalnızca birincil kullanıcı olarak çalıştırılabilir.
-\n&amp;TERMUX_APP_NAME için derlenen önyükleme ikili dosyaları; sabit kodlu $PREFIX yoluna sahiptir ve aşağıdakilerden başka herhangi bir yol altına kurulamaz:
+    <string name="bootstrap_error_not_primary_user_message">&TERMUX_APP_NAME; yalnızca birincil kullanıcı olarak çalıştırılabilir.
+\n&TERMUX_APP_NAME; için derlenen önyükleme ikili dosyaları sabit kodlu $PREFIX yoluna sahiptir ve aşağıdakilerden başka herhangi bir yol altına kurulamaz:
 \n%1$s.</string>
     <string name="title_rename_session">Oturum ismini ayarla</string>
     <string name="action_autofill_password">Şifreyi otomatik doldur</string>
@@ -102,7 +102,7 @@
     <string name="error_termux_service_start_failed_general">TermuxService başlatılamadı. Hata mesajı için logcat\'i kontrol edin.</string>
     <string name="error_termux_service_start_failed_bg">Android arka plan kısıtlamaları nedeniyle uygulama arka plandayken TermuxService başlatılamadı.</string>
     <string name="termux_debugging_preferences_summary">Hata ayıklama için tercihler</string>
-    <string name="termux_preferences_summary">&amp;TERMUX_APP_NAME için tercihler; uygulama</string>
+    <string name="termux_preferences_summary">&TERMUX_APP_NAME; uygulaması için tercihler</string>
     <string name="termux_terminal_view_key_logging_enabled_title">Terminal Görünüm Anahtarı Günlükleme</string>
     <string name="termux_logging_header">Günlükleme</string>
     <string name="termux_soft_keyboard_enabled_title">Klavye Etkin</string>
@@ -118,11 +118,11 @@
     <string name="termux_terminal_view_activity_remove_on">&TERMUX_APP_NAME; etkin terminal oturumu yoksa kapanacak ve kendisini son uygulamalardan kaldıracaktır. (Varsayılan)</string>
     <string name="termux_style_preferences_title">&TERMUX_APP_NAME; Görünüm</string>
     <string name="termux_background_image_enabled_title">Arkaplan resmini görüntüle</string>
-    <string name="termux_float_preferences_summary">&amp;TERMUX_FLOAT_APP_NAME için tercihler; uygulama</string>
+    <string name="termux_float_preferences_summary">&TERMUX_FLOAT_APP_NAME; uygulaması için tercihler</string>
     <string name="termux_background_image_enabled_off">Arka plan resmi devre dışı bırakılacak. Etkinleştirmek için uygun dikey ve yatay dosyaların bulunduğundan emin olun. Yeni bir arka plan ayarlamak istiyorsanız, Terminal\'e uzun tıklayarak bağlam menüsünden ayarlayın. (Varsayılan)</string>
     <string name="donate_preference_title">Bağış Yap</string>
-    <string name="termux_tasker_preferences_summary">&amp;TERMUX_TASKER_APP_NAME için tercihler; uygulama</string>
-    <string name="termux_widget_preferences_summary">&amp;TERMUX_WIDGET_APP_NAME için tercihler;uygulama</string>
+    <string name="termux_tasker_preferences_summary">&TERMUX_TASKER_APP_NAME; uygulaması için tercihler</string>
+    <string name="termux_widget_preferences_summary">&TERMUX_WIDGET_APP_NAME; uygulaması için tercihler</string>
     <string name="about_preference_title">Hakkında</string>
     <string name="termux_soft_keyboard_enabled_only_if_no_hardware_off">Donanım klavyesi bağlı olsa bile sanal klavye etkinleştirilecektir. (Varsayılan)</string>
     <string name="termux_terminal_view_preferences_summary">Terminal Görünümü için tercihler</string>
